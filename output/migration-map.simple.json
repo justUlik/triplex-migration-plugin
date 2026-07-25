@@ -1,0 +1,243 @@
+{
+    "Form": [
+        "FormAd"
+    ],
+    "View": [
+        "Empty View"
+    ],
+    "Alerts": [
+        "Alerts"
+    ],
+    "Amount": [
+        "Amount"
+    ],
+    "Body Page": [
+        "Body Page"
+    ],
+    "Buttons": [
+        "Button",
+        "Button Dropdown"
+    ],
+    "Cards": [
+        "Cards"
+    ],
+    "Checkboxes": [
+        "Checkboxes"
+    ],
+    "Chip Components": [
+        "Chip Components"
+    ],
+    "Calendar": [
+        "Calendar"
+    ],
+    "Date and Month Year Pickers": [
+        "Date and Month Year Fields"
+    ],
+    "Date Ranges": [
+        "Date Range Fields"
+    ],
+    "Divider": [
+        "Divider"
+    ],
+    "Dropdowns": [
+        "Dropdowns"
+    ],
+    "Footer Page": [
+        "Footer Page"
+    ],
+    "Inputs": [
+        "Text Field",
+        "Text Area Field",
+        "Number Field",
+        "Amount Field",
+        "Masked Field",
+        "SMS Field"
+    ],
+    "Header Page": [
+        "Header Page"
+    ],
+    "Label": [],
+    "Lightbox": [
+        "Lightbox"
+    ],
+    "Link": [
+        "Link"
+    ],
+    "List": [
+        "List"
+    ],
+    "Marker Status": [
+        "Marker Status"
+    ],
+    "Modal Window": [
+        "Modal Window"
+    ],
+    "Multiselect": [
+        "Multiselect Field"
+    ],
+    "Business": [
+        "Business"
+    ],
+    "System": [
+        "System"
+    ],
+    "Ordered&Unordered List": [
+        "Ordered&Unordered List"
+    ],
+    "Page": [
+        "Page"
+    ],
+    "Pagination": [],
+    "Radio Group": [
+        "Radio Group"
+    ],
+    "Segmented Control": [
+        "Segmented Control"
+    ],
+    "Selects": [
+        "Select Field"
+    ],
+    "Sliders": [
+        "Slider"
+    ],
+    "Spoiler": [
+        "Spoiler"
+    ],
+    "Status Tracker": [
+        "Status Tracker"
+    ],
+    "Stepper": [
+        "Stepper"
+    ],
+    "Suggest": [
+        "Suggest Field"
+    ],
+    "Table": [
+        "Table"
+    ],
+    "Tabs": [
+        "Tabs"
+    ],
+    "Tabs Line": [
+        "Tabs Line"
+    ],
+    "Tabs Folder": [
+        "Tabs"
+    ],
+    "Tags": [
+        "Tags"
+    ],
+    "Text Field": [
+        "Text Field"
+    ],
+    "Tooltip": [
+        "Tooltip"
+    ],
+    "Upload Zone": [
+        "Upload Zone"
+    ],
+    "Widget": [
+        "Widget"
+    ],
+    "Alert Connection": [
+        "Alert Connection"
+    ],
+    "Alert ORD": [
+        "Alert ORD"
+    ],
+    "Alert Widget": [
+        "Alert Widget"
+    ],
+    "Assistant Alert": [
+        "Assistant Alert"
+    ],
+    "Assistant Alert Main": [
+        "Assistant Alert Main"
+    ],
+    "Assistant Notification": [
+        "Assistant Notification"
+    ],
+    "Async Processes Widget": [
+        "Async Processes Widget"
+    ],
+    "Bubble": [
+        "Assistant Bubble",
+        "Bubbles"
+    ],
+    "Calendar Widget": [
+        "Calendar Widget"
+    ],
+    "Card Context": [
+        "Assistant Card Context"
+    ],
+    "Cobrowsing": [
+        "Cobrowsing"
+    ],
+    "Context Footer": [
+        "Feature Context Footer"
+    ],
+    "Chat Card Action": [
+        "Chat Card Action"
+    ],
+    "Feature Notification": [
+        "Feature Notification"
+    ],
+    "FormAd": [
+        "FormAd"
+    ],
+    "Ghost Item": [
+        "Ghost Item"
+    ],
+    "GhostTab": [
+        "Ghost Tab"
+    ],
+    "Main Page Context": [
+        "Main Page Context"
+    ],
+    "Marketplace Label": [],
+    "Marketplace Cards": [
+        "Marketplace Cards"
+    ],
+    "PinCode Entering": [
+        "PinCode Entering"
+    ],
+    "Post Footer": [
+        "Post Footer"
+    ],
+    "Rating": [
+        "Rating"
+    ],
+    "SafeBusiness": [
+        "SafeBusiness"
+    ],
+    "Shortcuts": [
+        "Shortcuts"
+    ],
+    "Story Context Header": [],
+    "Smart Help Tooltip": [],
+    "Smart Helpbox": [
+        "Helpbox"
+    ],
+    "Subway Chart": [
+        "Subway Chart"
+    ],
+    "Tags Color": [
+        "Tags"
+    ],
+    "Timer Progress": [
+        "Timer Progress"
+    ],
+    "Tutorial": [],
+    "Offers Feed Cards": [
+        "Offers Feed Cards"
+    ],
+    "Offers Feed": [
+        "Offers Feed"
+    ],
+    "One Time Password": [
+        "One Time Password"
+    ],
+    "Overlay info": [
+        "Overlay Info"
+    ]
+}

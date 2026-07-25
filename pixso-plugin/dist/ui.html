@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --text: #202124;
+        --muted: #6b7280;
+        --border: #e5e7eb;
+        --accent: #2563eb;
+        --accent-bg: #eff6ff;
+        --danger: #b91c1c;
+        --success: #047857;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      .app {
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+      }
+
+      header {
+        padding: 16px 16px 12px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: 16px;
+        line-height: 1.25;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      main {
+        flex: 1;
+        padding: 16px;
+      }
+
+      footer {
+        display: flex;
+        gap: 8px;
+        justify-content: flex-end;
+        padding: 12px 16px 16px;
+        border-top: 1px solid var(--border);
+      }
+
+      .card {
+        padding: 12px;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: #fff;
+      }
+
+      .card + .card {
+        margin-top: 12px;
+      }
+
+      .label {
+        margin-bottom: 4px;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+      }
+
+      .value {
+        font-weight: 600;
+      }
+
+      .meta {
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .message {
+        margin-top: 12px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        background: #f3f4f6;
+        color: var(--muted);
+      }
+
+      .message.error {
+        background: #fef2f2;
+        color: var(--danger);
+      }
+
+      .message.success {
+        background: #ecfdf5;
+        color: var(--success);
+      }
+
+      .candidate {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        padding: 10px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        cursor: pointer;
+      }
+
+      .candidate + .candidate {
+        margin-top: 8px;
+      }
+
+      .candidate:hover,
+      .candidate.selected {
+        border-color: var(--accent);
+        background: var(--accent-bg);
+      }
+
+      .candidate input {
+        margin-top: 2px;
+      }
+
+      .candidate-name {
+        font-weight: 600;
+      }
+
+      .badge {
+        display: inline-flex;
+        margin-top: 4px;
+        padding: 2px 6px;
+        border-radius: 999px;
+        background: #f3f4f6;
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .badge.ready {
+        background: #ecfdf5;
+        color: var(--success);
+      }
+
+      .empty {
+        padding: 16px;
+        border: 1px dashed var(--border);
+        border-radius: 12px;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      select {
+        width: 100%;
+        margin-top: 8px;
+        padding: 8px 10px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #fff;
+        color: var(--text);
+      }
+
+      button {
+        border: 0;
+        border-radius: 9px;
+        padding: 9px 12px;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      button.secondary {
+        background: #f3f4f6;
+        color: var(--text);
+      }
+
+      button.primary {
+        background: var(--accent);
+        color: #fff;
+      }
+
+      button:disabled {
+        cursor: not-allowed;
+        opacity: 0.45;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>Triplex Migration Assistant</h1>
+        <p class="subtitle">Выдели legacy-компонент, выбери замену и поставь новый компонент рядом.</p>
+      </header>
+
+      <main>
+        <section class="card">
+          <div class="label">Выделение</div>
+          <div id="selectionValue" class="value">Нет данных</div>
+          <div id="selectionMeta" class="meta">Ожидаю выделение в макете.</div>
+        </section>
+
+        <section id="manualMatchCard" class="card" hidden>
+          <div class="label">Mapping вручную</div>
+          <div class="meta">Если имя слоя отличается от ключа в JSON, выбери old-компонент руками.</div>
+          <select id="manualOldSelect"></select>
+        </section>
+
+        <section class="card">
+          <div class="label">Варианты замены</div>
+          <div id="candidateList" class="empty">Список появится после выбора legacy-компонента.</div>
+        </section>
+
+        <div id="message" class="message">Готово к работе.</div>
+      </main>
+
+      <footer>
+        <button id="refreshButton" class="secondary" type="button">Обновить</button>
+        <button id="migrateButton" class="primary" type="button" disabled>Поставить рядом</button>
+      </footer>
+    </div>
+
+    <script>
+      let state = {
+        migrationMap: {},
+        registrySummary: {},
+        oldNames: [],
+        selectedCandidateName: "",
+        candidates: []
+      };
+
+      const selectionValue = document.getElementById("selectionValue");
+      const selectionMeta = document.getElementById("selectionMeta");
+      const manualMatchCard = document.getElementById("manualMatchCard");
+      const manualOldSelect = document.getElementById("manualOldSelect");
+      const candidateList = document.getElementById("candidateList");
+      const message = document.getElementById("message");
+      const refreshButton = document.getElementById("refreshButton");
+      const migrateButton = document.getElementById("migrateButton");
+
+      window.onmessage = (event) => {
+        const pluginMessage = event.data && event.data.pluginMessage;
+        if (!pluginMessage) {
+          return;
+        }
+
+        if (pluginMessage.type === "selection-state") {
+          renderSelectionState(pluginMessage);
+        }
+
+        if (pluginMessage.type === "migration-result") {
+          renderMessage(pluginMessage.message, pluginMessage.status);
+          migrateButton.disabled = !state.selectedCandidateName;
+        }
+      };
+
+      refreshButton.addEventListener("click", () => {
+        postPluginMessage({ type: "refresh-selection" });
+      });
+
+      migrateButton.addEventListener("click", () => {
+        if (!state.selectedCandidateName) {
+          return;
+        }
+
+        migrateButton.disabled = true;
+        renderMessage("Создаю новый компонент рядом с выделенным...", "info");
+        postPluginMessage({
+          type: "migrate-selected",
+          candidateName: state.selectedCandidateName
+        });
+      });
+
+      manualOldSelect.addEventListener("change", () => {
+        const oldName = manualOldSelect.value;
+        const candidates = (state.migrationMap[oldName] || []).map((name) => ({
+          name,
+          hasKey: Boolean(state.registrySummary[name] && state.registrySummary[name].hasKey),
+          importType: state.registrySummary[name] ? state.registrySummary[name].importType : "component"
+        }));
+
+        state.selectedCandidateName = "";
+        state.candidates = candidates;
+        renderCandidates(candidates);
+        renderMessage("Выбери вариант нового компонента.", "info");
+      });
+
+      function renderSelectionState(nextState) {
+        state.migrationMap = nextState.migrationMap || state.migrationMap || {};
+        state.registrySummary = nextState.registrySummary || state.registrySummary || {};
+        state.oldNames = nextState.oldNames || [];
+        state.candidates = nextState.candidates || [];
+        state.selectedCandidateName = "";
+
+        ensureManualOptions(state.oldNames);
+
+        if (nextState.selectedNode) {
+          selectionValue.textContent = nextState.selectedNode.name;
+          selectionMeta.textContent = `${nextState.selectedNode.type} · ${Math.round(nextState.selectedNode.width)}x${Math.round(nextState.selectedNode.height)}`;
+        } else {
+          selectionValue.textContent = "Нет подходящего выделения";
+          selectionMeta.textContent = nextState.message || "";
+        }
+
+        if (nextState.matchedOldName) {
+          manualMatchCard.hidden = true;
+          renderMessage(`Найден mapping: ${nextState.matchedOldName}`, "success");
+        } else {
+          manualMatchCard.hidden = false;
+          renderMessage(nextState.message || "Mapping не найден.", nextState.status === "invalid-selection" ? "error" : "info");
+        }
+
+        renderCandidates(state.candidates);
+      }
+
+      function ensureManualOptions(oldNames) {
+        manualOldSelect.innerHTML = "";
+
+        oldNames.forEach((oldName) => {
+          const option = document.createElement("option");
+          option.value = oldName;
+          option.textContent = oldName;
+          manualOldSelect.appendChild(option);
+        });
+      }
+
+      function renderCandidates(candidates) {
+        candidateList.innerHTML = "";
+        migrateButton.disabled = true;
+
+        if (!candidates.length) {
+          candidateList.className = "empty";
+          candidateList.textContent = "Для выбранного old-компонента нет вариантов замены.";
+          return;
+        }
+
+        candidateList.className = "";
+
+        candidates.forEach((candidate) => {
+          const item = document.createElement("label");
+          item.className = "candidate";
+
+          const input = document.createElement("input");
+          input.type = "radio";
+          input.name = "candidate";
+          input.value = candidate.name;
+
+          const content = document.createElement("div");
+          const name = document.createElement("div");
+          name.className = "candidate-name";
+          name.textContent = candidate.name;
+
+          const badge = document.createElement("span");
+          badge.className = candidate.hasKey ? "badge ready" : "badge";
+          badge.textContent = candidate.hasKey
+            ? `key указан · ${candidate.importType}`
+            : "key пока не указан";
+
+          content.appendChild(name);
+          content.appendChild(badge);
+          item.appendChild(input);
+          item.appendChild(content);
+
+          item.addEventListener("click", () => {
+            state.selectedCandidateName = candidate.name;
+            document.querySelectorAll(".candidate").forEach((node) => node.classList.remove("selected"));
+            item.classList.add("selected");
+            input.checked = true;
+            migrateButton.disabled = false;
+          });
+
+          candidateList.appendChild(item);
+        });
+      }
+
+      function renderMessage(text, status) {
+        message.textContent = text || "";
+        message.className = "message";
+
+        if (status === "error") {
+          message.classList.add("error");
+        }
+
+        if (status === "success") {
+          message.classList.add("success");
+        }
+      }
+
+      function postPluginMessage(pluginMessage) {
+        parent.postMessage({ pluginMessage }, "*");
+      }
+    </script>
+  </body>
+</html>

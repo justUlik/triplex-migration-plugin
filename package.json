@@ -1,0 +1,23 @@
+{
+  "name": "triplex-migration-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "server": "tsx src/server.ts",
+    "build:pixso-plugin": "node pixso-plugin/build.mjs",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "cheerio": "latest",
+    "fastify": "^5.10.0",
+    "tsx": "latest",
+    "typescript": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest"
+  }
+}

@@ -1,0 +1,245 @@
+[
+    {
+        "oldComponentId": "old:form",
+        "oldComponentName": "Form",
+        "oldTechnicalComponents": [
+            "AccordionForm"
+        ],
+        "candidates": [
+            {
+                "newComponentId": "new:form-ad",
+                "newComponentName": "FormAd",
+                "confidence": 0.5,
+                "matchType": "similar",
+                "reason": "Component names have overlapping normalized tokens."
+            }
+        ],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:view",
+        "oldComponentName": "View",
+        "oldTechnicalComponents": [
+            "AccordionView"
+        ],
+        "candidates": [
+            {
+                "newComponentId": "new:empty-view",
+                "newComponentName": "Empty View",
+                "confidence": 0.5,
+                "matchType": "similar",
+                "reason": "Component names have overlapping normalized tokens."
+            }
+        ],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:label",
+        "oldComponentName": "Label",
+        "oldTechnicalComponents": [
+            "Label"
+        ],
+        "candidates": [],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:pagination",
+        "oldComponentName": "Pagination",
+        "oldTechnicalComponents": [
+            "Pagination"
+        ],
+        "candidates": [],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:tabs-folder",
+        "oldComponentName": "Tabs Folder",
+        "oldTechnicalComponents": [
+            "TabsFolder",
+            "CarouselExtended"
+        ],
+        "candidates": [
+            {
+                "newComponentId": "new:tabs",
+                "newComponentName": "Tabs",
+                "confidence": 0.5,
+                "matchType": "similar",
+                "reason": "Component names have overlapping normalized tokens."
+            }
+        ],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:bubble",
+        "oldComponentName": "Bubble",
+        "oldTechnicalComponents": [],
+        "candidates": [
+            {
+                "newComponentId": "new:assistant-bubble",
+                "newComponentName": "Assistant Bubble",
+                "confidence": 0.55,
+                "matchType": "manual",
+                "reason": "Bubble may map either to Giga Assistant Bubble or Online Chat Bubbles."
+            },
+            {
+                "newComponentId": "new:bubbles",
+                "newComponentName": "Bubbles",
+                "confidence": 0.55,
+                "matchType": "manual",
+                "reason": "Bubble may map either to Giga Assistant Bubble or Online Chat Bubbles."
+            }
+        ],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:card-context",
+        "oldComponentName": "Card Context",
+        "oldTechnicalComponents": [],
+        "candidates": [
+            {
+                "newComponentId": "new:assistant-card-context",
+                "newComponentName": "Assistant Card Context",
+                "confidence": 0.67,
+                "matchType": "similar",
+                "reason": "Component names have overlapping normalized tokens."
+            }
+        ],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:marketplace-label",
+        "oldComponentName": "Marketplace Label",
+        "oldTechnicalComponents": [],
+        "candidates": [],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:story-context-header",
+        "oldComponentName": "Story Context Header",
+        "oldTechnicalComponents": [],
+        "candidates": [],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:smart-help-tooltip",
+        "oldComponentName": "Smart Help Tooltip",
+        "oldTechnicalComponents": [],
+        "candidates": [],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:smart-helpbox",
+        "oldComponentName": "Smart Helpbox",
+        "oldTechnicalComponents": [],
+        "candidates": [
+            {
+                "newComponentId": "new:helpbox",
+                "newComponentName": "Helpbox",
+                "confidence": 0.65,
+                "matchType": "manual",
+                "reason": "Names are semantically close, but the role should be checked manually."
+            }
+        ],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:tag-color",
+        "oldComponentName": "Tags Color",
+        "oldTechnicalComponents": [],
+        "candidates": [
+            {
+                "newComponentId": "new:tag",
+                "newComponentName": "Tags",
+                "confidence": 0.5,
+                "matchType": "similar",
+                "reason": "Component names have overlapping normalized tokens."
+            }
+        ],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    },
+    {
+        "oldComponentId": "old:tutorial",
+        "oldComponentName": "Tutorial",
+        "oldTechnicalComponents": [],
+        "candidates": [],
+        "needsReview": true,
+        "sources": [
+            {
+                "type": "docs",
+                "url": "https://triplex-design.ru/ru/Web"
+            }
+        ]
+    }
+]

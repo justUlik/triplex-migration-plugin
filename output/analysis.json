@@ -1,0 +1,4140 @@
+{
+    "sources": {
+        "oldDocsComponents": [
+            {
+                "version": "old",
+                "name": "Form",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform/accordions",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "View",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform/accordions",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Alerts",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Amount",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Body Page",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Buttons",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Cards",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Checkboxes",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Chip Components",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Calendar",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform/date",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Date and Month Year Pickers",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform/date",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Date Ranges",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform/date",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Divider",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Dropdowns",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Footer Page",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Inputs",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Header Page",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Label",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Lightbox",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Link",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "List",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Marker Status",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Modal Window",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Multiselect",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Business",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform/notifications",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "System",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform/notifications",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Ordered&Unordered List",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Page",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Pagination",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Radio Group",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Segmented Control",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Selects",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Sliders",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Spoiler",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Status Tracker",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Stepper",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Suggest",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Table",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Tabs",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Tabs Line",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Tabs Folder",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Tags",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Text Field",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Tooltip",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Upload Zone",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Widget",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Alert Connection",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Alert ORD",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Alert Widget",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Assistant Alert",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Assistant Alert Main",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Assistant Notification",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Async Processes Widget",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Bubble",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Calendar Widget",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Card Context",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Cobrowsing",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Context Footer",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Chat Card Action",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Feature Notification",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "FormAd",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Ghost Item",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "GhostTab",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Main Page Context",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Marketplace Label",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Marketplace Cards",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "PinCode Entering",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Post Footer",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Rating",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "SafeBusiness",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Shortcuts",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Story Context Header",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Smart Help Tooltip",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Smart Helpbox",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Subway Chart",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Tags Color",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Timer Progress",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Tutorial",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Offers Feed Cards",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Offers Feed",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "One Time Password",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "old",
+                "name": "Overlay info",
+                "url": "https://triplex-design.ru/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            }
+        ],
+        "newDocsComponents": [
+            {
+                "version": "new",
+                "name": "Alerts",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Amount",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Amount Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Avatar",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Badge",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Body Page",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Button",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/buttons",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Button Dropdown",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/buttons",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Cards",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Carousel",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Checkboxes",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Chip Components",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Collapsible Tree",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Calendar",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/date",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Date and Month Year Fields",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/date",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Date Range Fields",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/date",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Divider",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Dropdowns",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Empty View",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Footer Page",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Header Page",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Helpbox",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Image Gallery",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Basic",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/island",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Accordion",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/island",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Widget",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/island",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Lightbox",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Link",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "List",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Loader",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Masked Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Marker Status",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Modal Window",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Multiselect Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Business",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/notifications",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "System",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform/notifications",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Number Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Ordered&Unordered List",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Page",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Radio Group",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Segmented Control",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Select Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Slider",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "SMS Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Spoiler",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Status Tracker",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Stepper",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Suggest Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Table",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Tabs",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Tabs Line",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Tags",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Text Area Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Text Field",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Tooltip",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Upload Zone",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "platform",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Alert Connection",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Alert ORD",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Alert Widget",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Async Processes Widget",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Attachment",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Badge Documents",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Business Card",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Calendar Widget",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Cobrowsing",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Feature Context Footer",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Feature Notification",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "FormAd",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Ghost Item",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Ghost Tab",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Assistant Alert",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Assistant Alert Main",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Assistant Bubble",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Assistant Card Context",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Assistant Context Footer",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Assistant Loader",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Assistant Notification",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Chat Card Action",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Dialog Container",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Markdown",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Suggests",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Input",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/giga-assistant",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Image Editor",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Main Page Context",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Marketplace Cards",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Offers Feed Cards",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Offers Feed",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "One Time Password",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Overlay Info",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Bubbles",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/online-chat",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Dialog Elements",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/online-chat",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Down Button",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/online-chat",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Island Chat",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/online-chat",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Sticker",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product/online-chat",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Password Verification",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "PinCode Entering",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Post Footer",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Post Header",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Post Comment",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Rating",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Road Map",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "SafeBusiness",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Shortcuts",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Subway Chart",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            },
+            {
+                "version": "new",
+                "name": "Timer Progress",
+                "url": "https://triplex-design.ru/next/ru/Web",
+                "category": "product",
+                "source": "catalog-fallback"
+            }
+        ],
+        "repoComponents": [
+            {
+                "name": "AccordionForm",
+                "path": "src/components/AccordionForm/AccordionForm.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/AccordionForm/AccordionForm.tsx"
+            },
+            {
+                "name": "AccordionView",
+                "path": "src/components/AccordionView/AccordionView.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/AccordionView/AccordionView.tsx"
+            },
+            {
+                "name": "AlertContext",
+                "path": "src/components/Alert/AlertContext/AlertContext.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Alert/AlertContext/AlertContext.tsx"
+            },
+            {
+                "name": "AlertProcess",
+                "path": "src/components/Alert/AlertProcess/AlertProcess.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Alert/AlertProcess/AlertProcess.tsx"
+            },
+            {
+                "name": "Amount",
+                "path": "src/components/Amount/Amount.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Amount/Amount.tsx"
+            },
+            {
+                "name": "Button",
+                "path": "src/components/Button/Button.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Button/Button.tsx"
+            },
+            {
+                "name": "ButtonIcon",
+                "path": "src/components/Button/ButtonIcon.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Button/ButtonIcon.tsx"
+            },
+            {
+                "name": "ButtonDropdown",
+                "path": "src/components/Button/ButtonDropdown.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Button/ButtonDropdown.tsx"
+            },
+            {
+                "name": "ButtonDropdownExtended",
+                "path": "src/components/Button/ButtonDropdownExtended.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Button/ButtonDropdownExtended.tsx"
+            },
+            {
+                "name": "CardStatic",
+                "path": "src/components/Card/CardStatic.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Card/CardStatic.tsx"
+            },
+            {
+                "name": "CardAction",
+                "path": "src/components/Card/CardAction.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Card/CardAction.tsx"
+            },
+            {
+                "name": "Checkbox",
+                "path": "src/components/Checkbox/Checkbox.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Checkbox/Checkbox.tsx"
+            },
+            {
+                "name": "CheckboxXGroup",
+                "path": "src/components/Checkbox/CheckboxXGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Checkbox/CheckboxXGroup.tsx"
+            },
+            {
+                "name": "CheckboxYGroup",
+                "path": "src/components/Checkbox/CheckboxYGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Checkbox/CheckboxYGroup.tsx"
+            },
+            {
+                "name": "Chip",
+                "path": "src/components/Chip/Chip.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/Chip.tsx"
+            },
+            {
+                "name": "ChipDatePicker",
+                "path": "src/components/Chip/ChipDatePicker.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/ChipDatePicker.tsx"
+            },
+            {
+                "name": "ChipIcon",
+                "path": "src/components/Chip/ChipIcon.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/ChipIcon.tsx"
+            },
+            {
+                "name": "ChipMultiselect",
+                "path": "src/components/Chip/ChipMultiselect.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/ChipMultiselect.tsx"
+            },
+            {
+                "name": "ChipOptions",
+                "path": "src/components/Chip/ChipOptions.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/ChipOptions.tsx"
+            },
+            {
+                "name": "ChipSelect",
+                "path": "src/components/Chip/ChipSelect.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/ChipSelect.tsx"
+            },
+            {
+                "name": "ChipSort",
+                "path": "src/components/Chip/ChipSort.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/ChipSort.tsx"
+            },
+            {
+                "name": "ChipSuggest",
+                "path": "src/components/Chip/ChipSuggest.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Chip/ChipSuggest.tsx"
+            },
+            {
+                "name": "ChipGroup",
+                "path": "src/components/ChipGroup/ChipGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/ChipGroup/ChipGroup.tsx"
+            },
+            {
+                "name": "CheckboxTree",
+                "path": "src/components/CheckboxTree/CheckboxTree.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/CheckboxTree/CheckboxTree.tsx"
+            },
+            {
+                "name": "CheckboxTreeExtended",
+                "path": "src/components/CheckboxTreeExtended/CheckboxTreeExtended.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/CheckboxTreeExtended/CheckboxTreeExtended.tsx"
+            },
+            {
+                "name": "Col",
+                "path": "src/components/Col/Col.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Col/Col.tsx"
+            },
+            {
+                "name": "Calendar",
+                "path": "src/components/Calendar/Calendar.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Calendar/Calendar.tsx"
+            },
+            {
+                "name": "DatePicker",
+                "path": "src/components/DatePicker/DatePicker.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/DatePicker/DatePicker.tsx"
+            },
+            {
+                "name": "MonthYearPicker",
+                "path": "src/components/MonthYearPicker/MonthYearPicker.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/MonthYearPicker/MonthYearPicker.tsx"
+            },
+            {
+                "name": "DateRange",
+                "path": "src/components/DateRange/DateRange.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/DateRange/DateRange.tsx"
+            },
+            {
+                "name": "Divider",
+                "path": "src/components/Divider/Divider.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Divider/Divider.tsx"
+            },
+            {
+                "name": "DocumentNumberEdit",
+                "path": "src/components/DocumentNumberEdit/DocumentNumberEdit.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/DocumentNumberEdit/DocumentNumberEdit.tsx"
+            },
+            {
+                "name": "Ellipsis",
+                "path": "src/components/Ellipsis/Ellipsis.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Ellipsis/Ellipsis.tsx"
+            },
+            {
+                "name": "Gap",
+                "path": "src/components/Gap/Gap.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Gap/Gap.tsx"
+            },
+            {
+                "name": "FormGroup",
+                "path": "src/components/FormGroup/FormGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/FormGroup/FormGroup.tsx"
+            },
+            {
+                "name": "HelpBox",
+                "path": "src/components/HelpBox/HelpBox.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/HelpBox/HelpBox.tsx"
+            },
+            {
+                "name": "Input",
+                "path": "src/components/Input/Input.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Input/Input.tsx"
+            },
+            {
+                "name": "NumberInput",
+                "path": "src/components/NumberInput/NumberInput.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/NumberInput/NumberInput.tsx"
+            },
+            {
+                "name": "AmountInput",
+                "path": "src/components/AmountInput/AmountInput.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/AmountInput/AmountInput.tsx"
+            },
+            {
+                "name": "TextArea",
+                "path": "src/components/TextArea/TextArea.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/TextArea/TextArea.tsx"
+            },
+            {
+                "name": "MaskedInput",
+                "path": "src/components/MaskedInput/MaskedInput.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/MaskedInput/MaskedInput.tsx"
+            },
+            {
+                "name": "InputGroup",
+                "path": "src/components/InputGroup/InputGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/InputGroup/InputGroup.tsx"
+            },
+            {
+                "name": "SMSInput",
+                "path": "src/components/SMSInput/SMSInput.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/SMSInput/SMSInput.tsx"
+            },
+            {
+                "name": "Label",
+                "path": "src/components/Label/Label.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Label/Label.tsx"
+            },
+            {
+                "name": "LightBox",
+                "path": "src/components/LightBox/LightBox.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/LightBox/LightBox.tsx"
+            },
+            {
+                "name": "Link",
+                "path": "src/components/Link/Link.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Link/Link.tsx"
+            },
+            {
+                "name": "List",
+                "path": "src/components/List/List.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/List/List.tsx"
+            },
+            {
+                "name": "ListItem",
+                "path": "src/components/List/components/ListItem.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/List/components/ListItem.tsx"
+            },
+            {
+                "name": "ListItemControls",
+                "path": "src/components/List/components/ListItemControls.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/List/components/ListItemControls.tsx"
+            },
+            {
+                "name": "ListMaster",
+                "path": "src/components/ListMaster/ListMaster.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/ListMaster/ListMaster.tsx"
+            },
+            {
+                "name": "MarkerStatus",
+                "path": "src/components/MarkerStatus/MarkerStatus.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/MarkerStatus/MarkerStatus.tsx"
+            },
+            {
+                "name": "MediaWidth",
+                "path": "src/components/MediaWidth/MediaWidth.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/MediaWidth/MediaWidth.tsx"
+            },
+            {
+                "name": "ModalWindow",
+                "path": "src/components/ModalWindow/ModalWindow.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/ModalWindow/ModalWindow.tsx"
+            },
+            {
+                "name": "Multiselect",
+                "path": "src/components/Multiselect/Multiselect.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Multiselect/Multiselect.tsx"
+            },
+            {
+                "name": "Notification",
+                "path": "src/components/Notification/Notification.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Notification/Notification.tsx"
+            },
+            {
+                "name": "OrderedList",
+                "path": "src/components/OrderedList/OrderedList.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/OrderedList/OrderedList.tsx"
+            },
+            {
+                "name": "Overlay",
+                "path": "src/components/Overlay/Overlay.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Overlay/Overlay.tsx"
+            },
+            {
+                "name": "Page",
+                "path": "src/components/Page/Page.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Page/Page.tsx"
+            },
+            {
+                "name": "HeaderPage",
+                "path": "src/components/Page/components/HeaderPage.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Page/components/HeaderPage.tsx"
+            },
+            {
+                "name": "FooterPage",
+                "path": "src/components/Page/components/FooterPage.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Page/components/FooterPage.tsx"
+            },
+            {
+                "name": "BodyPage",
+                "path": "src/components/Page/components/BodyPage.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Page/components/BodyPage.tsx"
+            },
+            {
+                "name": "Pagination",
+                "path": "src/components/Pagination/Pagination.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Pagination/Pagination.tsx"
+            },
+            {
+                "name": "Radio",
+                "path": "src/components/Radio/Radio.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Radio/Radio.tsx"
+            },
+            {
+                "name": "RadioXGroup",
+                "path": "src/components/Radio/RadioXGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Radio/RadioXGroup.tsx"
+            },
+            {
+                "name": "RadioYGroup",
+                "path": "src/components/Radio/RadioYGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Radio/RadioYGroup.tsx"
+            },
+            {
+                "name": "SegmentedControl",
+                "path": "src/components/SegmentedControl/SegmentedControl.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/SegmentedControl/SegmentedControl.tsx"
+            },
+            {
+                "name": "Skeleton",
+                "path": "src/components/Skeleton/Skeleton.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Skeleton/Skeleton.tsx"
+            },
+            {
+                "name": "Select",
+                "path": "src/components/Select/Select.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Select/Select.tsx"
+            },
+            {
+                "name": "SelectExtended",
+                "path": "src/components/SelectExtended/SelectExtended.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/SelectExtended/SelectExtended.tsx"
+            },
+            {
+                "name": "Slider",
+                "path": "src/components/Slider/Slider.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Slider/Slider.tsx"
+            },
+            {
+                "name": "SliderRange",
+                "path": "src/components/Slider/SliderRange.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Slider/SliderRange.tsx"
+            },
+            {
+                "name": "SliderExtended",
+                "path": "src/components/SliderExtended/SliderExtended.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/SliderExtended/SliderExtended.tsx"
+            },
+            {
+                "name": "Spinner",
+                "path": "src/components/Spinner/Spinner.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Spinner/Spinner.tsx"
+            },
+            {
+                "name": "SpinnerWidget",
+                "path": "src/components/SpinnerWidget/SpinnerWidget.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/SpinnerWidget/SpinnerWidget.tsx"
+            },
+            {
+                "name": "Spoiler",
+                "path": "src/components/Spoiler/Spoiler.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Spoiler/Spoiler.tsx"
+            },
+            {
+                "name": "StatusTracker",
+                "path": "src/components/StatusTracker/StatusTracker.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/StatusTracker/StatusTracker.tsx"
+            },
+            {
+                "name": "Stepper",
+                "path": "src/components/Stepper/Stepper.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Stepper/Stepper.tsx"
+            },
+            {
+                "name": "StepperExtended",
+                "path": "src/components/Stepper/StepperExtended.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Stepper/StepperExtended.tsx"
+            },
+            {
+                "name": "Suggest",
+                "path": "src/components/Suggest/Suggest.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Suggest/Suggest.tsx"
+            },
+            {
+                "name": "SuggestCustom",
+                "path": "src/components/Suggest/SuggestCustom.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Suggest/SuggestCustom.tsx"
+            },
+            {
+                "name": "TableBasic",
+                "path": "src/components/Tables/TableBasic/TableBasic.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Tables/TableBasic/TableBasic.tsx"
+            },
+            {
+                "name": "Tabs",
+                "path": "src/components/Tabs/Tabs.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Tabs/Tabs.tsx"
+            },
+            {
+                "name": "TabsExtended",
+                "path": "src/components/TabsExtended/TabsExtended.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/TabsExtended/TabsExtended.tsx"
+            },
+            {
+                "name": "TabsFolder",
+                "path": "src/components/TabsFolder/TabsFolder.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/TabsFolder/TabsFolder.tsx"
+            },
+            {
+                "name": "CarouselExtended",
+                "path": "src/components/CarouselExtended/CarouselExtended.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/CarouselExtended/CarouselExtended.tsx"
+            },
+            {
+                "name": "TabsLine",
+                "path": "src/components/TabsLine/TabsLine.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/TabsLine/TabsLine.tsx"
+            },
+            {
+                "name": "Tag",
+                "path": "src/components/Tag/Tag.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Tag/Tag.tsx"
+            },
+            {
+                "name": "TagGroup",
+                "path": "src/components/Tag/TagGroup.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Tag/TagGroup.tsx"
+            },
+            {
+                "name": "TextField",
+                "path": "src/components/TextField/TextField.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/TextField/TextField.tsx"
+            },
+            {
+                "name": "ThemeProvider",
+                "path": "src/components/ThemeProvider/ThemeProvider.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/ThemeProvider/ThemeProvider.tsx"
+            },
+            {
+                "name": "Tooltip",
+                "path": "src/components/Tooltip/Tooltip.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Tooltip/Tooltip.tsx"
+            },
+            {
+                "name": "Text",
+                "path": "src/components/Typography/Text.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Typography/Text.tsx"
+            },
+            {
+                "name": "Title",
+                "path": "src/components/Typography/Title.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Typography/Title.tsx"
+            },
+            {
+                "name": "UnorderedList",
+                "path": "src/components/UnorderedList/UnorderedList.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/UnorderedList/UnorderedList.tsx"
+            },
+            {
+                "name": "UploadZone",
+                "path": "src/components/UploadZone/UploadZone.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/UploadZone/UploadZone.tsx"
+            },
+            {
+                "name": "Widget",
+                "path": "src/components/Widget/Widget.tsx",
+                "sourceUrl": "https://github.com/SberBusiness/triplex/blob/main/src/components/Widget/Widget.tsx"
+            }
+        ]
+    },
+    "migrationMap": {
+        "generatedAt": "2026-07-23T11:53:22.645Z",
+        "entries": [
+            {
+                "oldComponentId": "old:form",
+                "oldComponentName": "Form",
+                "oldTechnicalComponents": [
+                    "AccordionForm"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:form-ad",
+                        "newComponentName": "FormAd",
+                        "confidence": 0.5,
+                        "matchType": "similar",
+                        "reason": "Component names have overlapping normalized tokens."
+                    }
+                ],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:view",
+                "oldComponentName": "View",
+                "oldTechnicalComponents": [
+                    "AccordionView"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:empty-view",
+                        "newComponentName": "Empty View",
+                        "confidence": 0.5,
+                        "matchType": "similar",
+                        "reason": "Component names have overlapping normalized tokens."
+                    }
+                ],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:alerts",
+                "oldComponentName": "Alerts",
+                "oldTechnicalComponents": [
+                    "AlertContext",
+                    "AlertProcess"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:alerts",
+                        "newComponentName": "Alerts",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:amount",
+                "oldComponentName": "Amount",
+                "oldTechnicalComponents": [
+                    "Amount"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:amount",
+                        "newComponentName": "Amount",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:body-page",
+                "oldComponentName": "Body Page",
+                "oldTechnicalComponents": [
+                    "BodyPage"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:body-page",
+                        "newComponentName": "Body Page",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:button",
+                "oldComponentName": "Buttons",
+                "oldTechnicalComponents": [
+                    "Button",
+                    "ButtonIcon",
+                    "ButtonDropdown"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:button",
+                        "newComponentName": "Button",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Buttons page contains Button and Button Dropdown variants."
+                    },
+                    {
+                        "newComponentId": "new:button-dropdown",
+                        "newComponentName": "Button Dropdown",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Buttons page contains Button and Button Dropdown variants."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:cards",
+                "oldComponentName": "Cards",
+                "oldTechnicalComponents": [
+                    "CardStatic",
+                    "CardAction"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:cards",
+                        "newComponentName": "Cards",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:checkbox",
+                "oldComponentName": "Checkboxes",
+                "oldTechnicalComponents": [
+                    "Checkbox",
+                    "CheckboxXGroup",
+                    "CheckboxYGroup"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:checkbox",
+                        "newComponentName": "Checkboxes",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:chip-components",
+                "oldComponentName": "Chip Components",
+                "oldTechnicalComponents": [
+                    "Chip",
+                    "ChipGroup"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:chip-components",
+                        "newComponentName": "Chip Components",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:calendar",
+                "oldComponentName": "Calendar",
+                "oldTechnicalComponents": [
+                    "Calendar"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:calendar",
+                        "newComponentName": "Calendar",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:date-and-month-year-pickers",
+                "oldComponentName": "Date and Month Year Pickers",
+                "oldTechnicalComponents": [
+                    "DatePicker",
+                    "MonthYearPicker"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:date-and-month-year-fields",
+                        "newComponentName": "Date and Month Year Fields",
+                        "confidence": 0.9,
+                        "matchType": "rename",
+                        "reason": "Picker naming changed to Field naming."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:date-ranges",
+                "oldComponentName": "Date Ranges",
+                "oldTechnicalComponents": [
+                    "DateRange"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:date-range-fields",
+                        "newComponentName": "Date Range Fields",
+                        "confidence": 0.9,
+                        "matchType": "rename",
+                        "reason": "Date range component moved to Field naming."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:divider",
+                "oldComponentName": "Divider",
+                "oldTechnicalComponents": [
+                    "Divider"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:divider",
+                        "newComponentName": "Divider",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:dropdowns",
+                "oldComponentName": "Dropdowns",
+                "oldTechnicalComponents": [
+                    "Dropdown"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:dropdowns",
+                        "newComponentName": "Dropdowns",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:footer-page",
+                "oldComponentName": "Footer Page",
+                "oldTechnicalComponents": [
+                    "FooterPage"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:footer-page",
+                        "newComponentName": "Footer Page",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:input",
+                "oldComponentName": "Inputs",
+                "oldTechnicalComponents": [
+                    "Input",
+                    "NumberInput",
+                    "AmountInput",
+                    "TextArea",
+                    "MaskedInput",
+                    "SMSInput"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:text-field",
+                        "newComponentName": "Text Field",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Inputs group was split into several field components in the new version."
+                    },
+                    {
+                        "newComponentId": "new:text-area-field",
+                        "newComponentName": "Text Area Field",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Inputs group was split into several field components in the new version."
+                    },
+                    {
+                        "newComponentId": "new:number-field",
+                        "newComponentName": "Number Field",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Inputs group was split into several field components in the new version."
+                    },
+                    {
+                        "newComponentId": "new:amount-field",
+                        "newComponentName": "Amount Field",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Inputs group was split into several field components in the new version."
+                    },
+                    {
+                        "newComponentId": "new:masked-field",
+                        "newComponentName": "Masked Field",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Inputs group was split into several field components in the new version."
+                    },
+                    {
+                        "newComponentId": "new:sms-field",
+                        "newComponentName": "SMS Field",
+                        "confidence": 0.95,
+                        "matchType": "split",
+                        "reason": "Old Inputs group was split into several field components in the new version."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:header-page",
+                "oldComponentName": "Header Page",
+                "oldTechnicalComponents": [
+                    "HeaderPage"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:header-page",
+                        "newComponentName": "Header Page",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:label",
+                "oldComponentName": "Label",
+                "oldTechnicalComponents": [
+                    "Label"
+                ],
+                "candidates": [],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:lightbox",
+                "oldComponentName": "Lightbox",
+                "oldTechnicalComponents": [
+                    "LightBox"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:lightbox",
+                        "newComponentName": "Lightbox",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:link",
+                "oldComponentName": "Link",
+                "oldTechnicalComponents": [
+                    "Link"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:link",
+                        "newComponentName": "Link",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:list",
+                "oldComponentName": "List",
+                "oldTechnicalComponents": [
+                    "List",
+                    "ListItem",
+                    "ListMaster"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:list",
+                        "newComponentName": "List",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:marker-status",
+                "oldComponentName": "Marker Status",
+                "oldTechnicalComponents": [
+                    "MarkerStatus"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:marker-status",
+                        "newComponentName": "Marker Status",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:modal-window",
+                "oldComponentName": "Modal Window",
+                "oldTechnicalComponents": [
+                    "ModalWindow"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:modal-window",
+                        "newComponentName": "Modal Window",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:multiselect",
+                "oldComponentName": "Multiselect",
+                "oldTechnicalComponents": [
+                    "Multiselect"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:multiselect-field",
+                        "newComponentName": "Multiselect Field",
+                        "confidence": 0.95,
+                        "matchType": "rename",
+                        "reason": "Multiselect was renamed to Multiselect Field."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:business",
+                "oldComponentName": "Business",
+                "oldTechnicalComponents": [
+                    "Notification"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:business",
+                        "newComponentName": "Business",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:system",
+                "oldComponentName": "System",
+                "oldTechnicalComponents": [
+                    "Notification"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:system",
+                        "newComponentName": "System",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:ordered-and-unordered-list",
+                "oldComponentName": "Ordered&Unordered List",
+                "oldTechnicalComponents": [
+                    "OrderedList",
+                    "UnorderedList"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:ordered-and-unordered-list",
+                        "newComponentName": "Ordered&Unordered List",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Component name is unchanged."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:page",
+                "oldComponentName": "Page",
+                "oldTechnicalComponents": [
+                    "Page"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:page",
+                        "newComponentName": "Page",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:pagination",
+                "oldComponentName": "Pagination",
+                "oldTechnicalComponents": [
+                    "Pagination"
+                ],
+                "candidates": [],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:radio-group",
+                "oldComponentName": "Radio Group",
+                "oldTechnicalComponents": [
+                    "Radio",
+                    "RadioXGroup",
+                    "RadioYGroup"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:radio-group",
+                        "newComponentName": "Radio Group",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:segmented-control",
+                "oldComponentName": "Segmented Control",
+                "oldTechnicalComponents": [
+                    "SegmentedControl"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:segmented-control",
+                        "newComponentName": "Segmented Control",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:select",
+                "oldComponentName": "Selects",
+                "oldTechnicalComponents": [
+                    "Select",
+                    "SelectExtended"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:select-field",
+                        "newComponentName": "Select Field",
+                        "confidence": 0.95,
+                        "matchType": "rename",
+                        "reason": "Selects was renamed to Select Field."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:slider",
+                "oldComponentName": "Sliders",
+                "oldTechnicalComponents": [
+                    "Slider",
+                    "SliderRange",
+                    "SliderExtended"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:slider",
+                        "newComponentName": "Slider",
+                        "confidence": 0.95,
+                        "matchType": "rename",
+                        "reason": "Plural Sliders became singular Slider."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:spoiler",
+                "oldComponentName": "Spoiler",
+                "oldTechnicalComponents": [
+                    "Spoiler"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:spoiler",
+                        "newComponentName": "Spoiler",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:status-tracker",
+                "oldComponentName": "Status Tracker",
+                "oldTechnicalComponents": [
+                    "StatusTracker"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:status-tracker",
+                        "newComponentName": "Status Tracker",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:stepper",
+                "oldComponentName": "Stepper",
+                "oldTechnicalComponents": [
+                    "Stepper",
+                    "StepperExtended"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:stepper",
+                        "newComponentName": "Stepper",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:suggest",
+                "oldComponentName": "Suggest",
+                "oldTechnicalComponents": [
+                    "Suggest",
+                    "SuggestCustom"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:suggest-field",
+                        "newComponentName": "Suggest Field",
+                        "confidence": 0.95,
+                        "matchType": "rename",
+                        "reason": "Suggest was renamed to Suggest Field."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:table",
+                "oldComponentName": "Table",
+                "oldTechnicalComponents": [
+                    "TableBasic"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:table",
+                        "newComponentName": "Table",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:tabs",
+                "oldComponentName": "Tabs",
+                "oldTechnicalComponents": [
+                    "Tabs"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:tabs",
+                        "newComponentName": "Tabs",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:tabs-line",
+                "oldComponentName": "Tabs Line",
+                "oldTechnicalComponents": [
+                    "TabsLine"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:tabs-line",
+                        "newComponentName": "Tabs Line",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:tabs-folder",
+                "oldComponentName": "Tabs Folder",
+                "oldTechnicalComponents": [
+                    "TabsFolder",
+                    "CarouselExtended"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:tabs",
+                        "newComponentName": "Tabs",
+                        "confidence": 0.5,
+                        "matchType": "similar",
+                        "reason": "Component names have overlapping normalized tokens."
+                    }
+                ],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:tag",
+                "oldComponentName": "Tags",
+                "oldTechnicalComponents": [
+                    "Tag",
+                    "TagGroup"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:tag",
+                        "newComponentName": "Tags",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:text-field",
+                "oldComponentName": "Text Field",
+                "oldTechnicalComponents": [
+                    "TextField"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:text-field",
+                        "newComponentName": "Text Field",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:tooltip",
+                "oldComponentName": "Tooltip",
+                "oldTechnicalComponents": [
+                    "Tooltip"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:tooltip",
+                        "newComponentName": "Tooltip",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:upload-zone",
+                "oldComponentName": "Upload Zone",
+                "oldTechnicalComponents": [
+                    "UploadZone"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:upload-zone",
+                        "newComponentName": "Upload Zone",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:widget",
+                "oldComponentName": "Widget",
+                "oldTechnicalComponents": [
+                    "Widget"
+                ],
+                "candidates": [
+                    {
+                        "newComponentId": "new:widget",
+                        "newComponentName": "Widget",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:alert-connection",
+                "oldComponentName": "Alert Connection",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:alert-connection",
+                        "newComponentName": "Alert Connection",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:alert-ord",
+                "oldComponentName": "Alert ORD",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:alert-ord",
+                        "newComponentName": "Alert ORD",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:alert-widget",
+                "oldComponentName": "Alert Widget",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:alert-widget",
+                        "newComponentName": "Alert Widget",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:assistant-alert",
+                "oldComponentName": "Assistant Alert",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:assistant-alert",
+                        "newComponentName": "Assistant Alert",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:assistant-alert-main",
+                "oldComponentName": "Assistant Alert Main",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:assistant-alert-main",
+                        "newComponentName": "Assistant Alert Main",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:assistant-notification",
+                "oldComponentName": "Assistant Notification",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:assistant-notification",
+                        "newComponentName": "Assistant Notification",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:async-processes-widget",
+                "oldComponentName": "Async Processes Widget",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:async-processes-widget",
+                        "newComponentName": "Async Processes Widget",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:bubble",
+                "oldComponentName": "Bubble",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:assistant-bubble",
+                        "newComponentName": "Assistant Bubble",
+                        "confidence": 0.55,
+                        "matchType": "manual",
+                        "reason": "Bubble may map either to Giga Assistant Bubble or Online Chat Bubbles."
+                    },
+                    {
+                        "newComponentId": "new:bubbles",
+                        "newComponentName": "Bubbles",
+                        "confidence": 0.55,
+                        "matchType": "manual",
+                        "reason": "Bubble may map either to Giga Assistant Bubble or Online Chat Bubbles."
+                    }
+                ],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:calendar-widget",
+                "oldComponentName": "Calendar Widget",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:calendar-widget",
+                        "newComponentName": "Calendar Widget",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:card-context",
+                "oldComponentName": "Card Context",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:assistant-card-context",
+                        "newComponentName": "Assistant Card Context",
+                        "confidence": 0.67,
+                        "matchType": "similar",
+                        "reason": "Component names have overlapping normalized tokens."
+                    }
+                ],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:cobrowsing",
+                "oldComponentName": "Cobrowsing",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:cobrowsing",
+                        "newComponentName": "Cobrowsing",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:context-footer",
+                "oldComponentName": "Context Footer",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:feature-context-footer",
+                        "newComponentName": "Feature Context Footer",
+                        "confidence": 0.85,
+                        "matchType": "rename",
+                        "reason": "New version adds Feature prefix to Context Footer."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:chat-card-action",
+                "oldComponentName": "Chat Card Action",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:chat-card-action",
+                        "newComponentName": "Chat Card Action",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:feature-notification",
+                "oldComponentName": "Feature Notification",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:feature-notification",
+                        "newComponentName": "Feature Notification",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:form-ad",
+                "oldComponentName": "FormAd",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:form-ad",
+                        "newComponentName": "FormAd",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:ghost-item",
+                "oldComponentName": "Ghost Item",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:ghost-item",
+                        "newComponentName": "Ghost Item",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:ghost-tab",
+                "oldComponentName": "GhostTab",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:ghost-tab",
+                        "newComponentName": "Ghost Tab",
+                        "confidence": 1,
+                        "matchType": "rename",
+                        "reason": "Only spacing changed in the component name."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:main-page-context",
+                "oldComponentName": "Main Page Context",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:main-page-context",
+                        "newComponentName": "Main Page Context",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:marketplace-label",
+                "oldComponentName": "Marketplace Label",
+                "oldTechnicalComponents": [],
+                "candidates": [],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:marketplace-cards",
+                "oldComponentName": "Marketplace Cards",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:marketplace-cards",
+                        "newComponentName": "Marketplace Cards",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:pin-code-entering",
+                "oldComponentName": "PinCode Entering",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:pin-code-entering",
+                        "newComponentName": "PinCode Entering",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:post-footer",
+                "oldComponentName": "Post Footer",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:post-footer",
+                        "newComponentName": "Post Footer",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:rating",
+                "oldComponentName": "Rating",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:rating",
+                        "newComponentName": "Rating",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:safe-business",
+                "oldComponentName": "SafeBusiness",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:safe-business",
+                        "newComponentName": "SafeBusiness",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:shortcuts",
+                "oldComponentName": "Shortcuts",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:shortcuts",
+                        "newComponentName": "Shortcuts",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:story-context-header",
+                "oldComponentName": "Story Context Header",
+                "oldTechnicalComponents": [],
+                "candidates": [],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:smart-help-tooltip",
+                "oldComponentName": "Smart Help Tooltip",
+                "oldTechnicalComponents": [],
+                "candidates": [],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:smart-helpbox",
+                "oldComponentName": "Smart Helpbox",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:helpbox",
+                        "newComponentName": "Helpbox",
+                        "confidence": 0.65,
+                        "matchType": "manual",
+                        "reason": "Names are semantically close, but the role should be checked manually."
+                    }
+                ],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:subway-chart",
+                "oldComponentName": "Subway Chart",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:subway-chart",
+                        "newComponentName": "Subway Chart",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:tag-color",
+                "oldComponentName": "Tags Color",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:tag",
+                        "newComponentName": "Tags",
+                        "confidence": 0.5,
+                        "matchType": "similar",
+                        "reason": "Component names have overlapping normalized tokens."
+                    }
+                ],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:timer-progress",
+                "oldComponentName": "Timer Progress",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:timer-progress",
+                        "newComponentName": "Timer Progress",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:tutorial",
+                "oldComponentName": "Tutorial",
+                "oldTechnicalComponents": [],
+                "candidates": [],
+                "needsReview": true,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:offers-feed-cards",
+                "oldComponentName": "Offers Feed Cards",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:offers-feed-cards",
+                        "newComponentName": "Offers Feed Cards",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:offers-feed",
+                "oldComponentName": "Offers Feed",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:offers-feed",
+                        "newComponentName": "Offers Feed",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:one-time-password",
+                "oldComponentName": "One Time Password",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:one-time-password",
+                        "newComponentName": "One Time Password",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            },
+            {
+                "oldComponentId": "old:overlay-info",
+                "oldComponentName": "Overlay info",
+                "oldTechnicalComponents": [],
+                "candidates": [
+                    {
+                        "newComponentId": "new:overlay-info",
+                        "newComponentName": "Overlay Info",
+                        "confidence": 1,
+                        "matchType": "exact",
+                        "reason": "Normalized component names are identical."
+                    }
+                ],
+                "needsReview": false,
+                "sources": [
+                    {
+                        "type": "docs",
+                        "url": "https://triplex-design.ru/ru/Web"
+                    }
+                ]
+            }
+        ]
+    },
+    "simpleDictionary": {
+        "Form": [
+            "FormAd"
+        ],
+        "View": [
+            "Empty View"
+        ],
+        "Alerts": [
+            "Alerts"
+        ],
+        "Amount": [
+            "Amount"
+        ],
+        "Body Page": [
+            "Body Page"
+        ],
+        "Buttons": [
+            "Button",
+            "Button Dropdown"
+        ],
+        "Cards": [
+            "Cards"
+        ],
+        "Checkboxes": [
+            "Checkboxes"
+        ],
+        "Chip Components": [
+            "Chip Components"
+        ],
+        "Calendar": [
+            "Calendar"
+        ],
+        "Date and Month Year Pickers": [
+            "Date and Month Year Fields"
+        ],
+        "Date Ranges": [
+            "Date Range Fields"
+        ],
+        "Divider": [
+            "Divider"
+        ],
+        "Dropdowns": [
+            "Dropdowns"
+        ],
+        "Footer Page": [
+            "Footer Page"
+        ],
+        "Inputs": [
+            "Text Field",
+            "Text Area Field",
+            "Number Field",
+            "Amount Field",
+            "Masked Field",
+            "SMS Field"
+        ],
+        "Header Page": [
+            "Header Page"
+        ],
+        "Label": [],
+        "Lightbox": [
+            "Lightbox"
+        ],
+        "Link": [
+            "Link"
+        ],
+        "List": [
+            "List"
+        ],
+        "Marker Status": [
+            "Marker Status"
+        ],
+        "Modal Window": [
+            "Modal Window"
+        ],
+        "Multiselect": [
+            "Multiselect Field"
+        ],
+        "Business": [
+            "Business"
+        ],
+        "System": [
+            "System"
+        ],
+        "Ordered&Unordered List": [
+            "Ordered&Unordered List"
+        ],
+        "Page": [
+            "Page"
+        ],
+        "Pagination": [],
+        "Radio Group": [
+            "Radio Group"
+        ],
+        "Segmented Control": [
+            "Segmented Control"
+        ],
+        "Selects": [
+            "Select Field"
+        ],
+        "Sliders": [
+            "Slider"
+        ],
+        "Spoiler": [
+            "Spoiler"
+        ],
+        "Status Tracker": [
+            "Status Tracker"
+        ],
+        "Stepper": [
+            "Stepper"
+        ],
+        "Suggest": [
+            "Suggest Field"
+        ],
+        "Table": [
+            "Table"
+        ],
+        "Tabs": [
+            "Tabs"
+        ],
+        "Tabs Line": [
+            "Tabs Line"
+        ],
+        "Tabs Folder": [
+            "Tabs"
+        ],
+        "Tags": [
+            "Tags"
+        ],
+        "Text Field": [
+            "Text Field"
+        ],
+        "Tooltip": [
+            "Tooltip"
+        ],
+        "Upload Zone": [
+            "Upload Zone"
+        ],
+        "Widget": [
+            "Widget"
+        ],
+        "Alert Connection": [
+            "Alert Connection"
+        ],
+        "Alert ORD": [
+            "Alert ORD"
+        ],
+        "Alert Widget": [
+            "Alert Widget"
+        ],
+        "Assistant Alert": [
+            "Assistant Alert"
+        ],
+        "Assistant Alert Main": [
+            "Assistant Alert Main"
+        ],
+        "Assistant Notification": [
+            "Assistant Notification"
+        ],
+        "Async Processes Widget": [
+            "Async Processes Widget"
+        ],
+        "Bubble": [
+            "Assistant Bubble",
+            "Bubbles"
+        ],
+        "Calendar Widget": [
+            "Calendar Widget"
+        ],
+        "Card Context": [
+            "Assistant Card Context"
+        ],
+        "Cobrowsing": [
+            "Cobrowsing"
+        ],
+        "Context Footer": [
+            "Feature Context Footer"
+        ],
+        "Chat Card Action": [
+            "Chat Card Action"
+        ],
+        "Feature Notification": [
+            "Feature Notification"
+        ],
+        "FormAd": [
+            "FormAd"
+        ],
+        "Ghost Item": [
+            "Ghost Item"
+        ],
+        "GhostTab": [
+            "Ghost Tab"
+        ],
+        "Main Page Context": [
+            "Main Page Context"
+        ],
+        "Marketplace Label": [],
+        "Marketplace Cards": [
+            "Marketplace Cards"
+        ],
+        "PinCode Entering": [
+            "PinCode Entering"
+        ],
+        "Post Footer": [
+            "Post Footer"
+        ],
+        "Rating": [
+            "Rating"
+        ],
+        "SafeBusiness": [
+            "SafeBusiness"
+        ],
+        "Shortcuts": [
+            "Shortcuts"
+        ],
+        "Story Context Header": [],
+        "Smart Help Tooltip": [],
+        "Smart Helpbox": [
+            "Helpbox"
+        ],
+        "Subway Chart": [
+            "Subway Chart"
+        ],
+        "Tags Color": [
+            "Tags"
+        ],
+        "Timer Progress": [
+            "Timer Progress"
+        ],
+        "Tutorial": [],
+        "Offers Feed Cards": [
+            "Offers Feed Cards"
+        ],
+        "Offers Feed": [
+            "Offers Feed"
+        ],
+        "One Time Password": [
+            "One Time Password"
+        ],
+        "Overlay info": [
+            "Overlay Info"
+        ]
+    },
+    "needsReview": [
+        {
+            "oldComponentId": "old:form",
+            "oldComponentName": "Form",
+            "oldTechnicalComponents": [
+                "AccordionForm"
+            ],
+            "candidates": [
+                {
+                    "newComponentId": "new:form-ad",
+                    "newComponentName": "FormAd",
+                    "confidence": 0.5,
+                    "matchType": "similar",
+                    "reason": "Component names have overlapping normalized tokens."
+                }
+            ],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:view",
+            "oldComponentName": "View",
+            "oldTechnicalComponents": [
+                "AccordionView"
+            ],
+            "candidates": [
+                {
+                    "newComponentId": "new:empty-view",
+                    "newComponentName": "Empty View",
+                    "confidence": 0.5,
+                    "matchType": "similar",
+                    "reason": "Component names have overlapping normalized tokens."
+                }
+            ],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:label",
+            "oldComponentName": "Label",
+            "oldTechnicalComponents": [
+                "Label"
+            ],
+            "candidates": [],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:pagination",
+            "oldComponentName": "Pagination",
+            "oldTechnicalComponents": [
+                "Pagination"
+            ],
+            "candidates": [],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:tabs-folder",
+            "oldComponentName": "Tabs Folder",
+            "oldTechnicalComponents": [
+                "TabsFolder",
+                "CarouselExtended"
+            ],
+            "candidates": [
+                {
+                    "newComponentId": "new:tabs",
+                    "newComponentName": "Tabs",
+                    "confidence": 0.5,
+                    "matchType": "similar",
+                    "reason": "Component names have overlapping normalized tokens."
+                }
+            ],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:bubble",
+            "oldComponentName": "Bubble",
+            "oldTechnicalComponents": [],
+            "candidates": [
+                {
+                    "newComponentId": "new:assistant-bubble",
+                    "newComponentName": "Assistant Bubble",
+                    "confidence": 0.55,
+                    "matchType": "manual",
+                    "reason": "Bubble may map either to Giga Assistant Bubble or Online Chat Bubbles."
+                },
+                {
+                    "newComponentId": "new:bubbles",
+                    "newComponentName": "Bubbles",
+                    "confidence": 0.55,
+                    "matchType": "manual",
+                    "reason": "Bubble may map either to Giga Assistant Bubble or Online Chat Bubbles."
+                }
+            ],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:card-context",
+            "oldComponentName": "Card Context",
+            "oldTechnicalComponents": [],
+            "candidates": [
+                {
+                    "newComponentId": "new:assistant-card-context",
+                    "newComponentName": "Assistant Card Context",
+                    "confidence": 0.67,
+                    "matchType": "similar",
+                    "reason": "Component names have overlapping normalized tokens."
+                }
+            ],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:marketplace-label",
+            "oldComponentName": "Marketplace Label",
+            "oldTechnicalComponents": [],
+            "candidates": [],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:story-context-header",
+            "oldComponentName": "Story Context Header",
+            "oldTechnicalComponents": [],
+            "candidates": [],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:smart-help-tooltip",
+            "oldComponentName": "Smart Help Tooltip",
+            "oldTechnicalComponents": [],
+            "candidates": [],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:smart-helpbox",
+            "oldComponentName": "Smart Helpbox",
+            "oldTechnicalComponents": [],
+            "candidates": [
+                {
+                    "newComponentId": "new:helpbox",
+                    "newComponentName": "Helpbox",
+                    "confidence": 0.65,
+                    "matchType": "manual",
+                    "reason": "Names are semantically close, but the role should be checked manually."
+                }
+            ],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:tag-color",
+            "oldComponentName": "Tags Color",
+            "oldTechnicalComponents": [],
+            "candidates": [
+                {
+                    "newComponentId": "new:tag",
+                    "newComponentName": "Tags",
+                    "confidence": 0.5,
+                    "matchType": "similar",
+                    "reason": "Component names have overlapping normalized tokens."
+                }
+            ],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        },
+        {
+            "oldComponentId": "old:tutorial",
+            "oldComponentName": "Tutorial",
+            "oldTechnicalComponents": [],
+            "candidates": [],
+            "needsReview": true,
+            "sources": [
+                {
+                    "type": "docs",
+                    "url": "https://triplex-design.ru/ru/Web"
+                }
+            ]
+        }
+    ],
+    "summary": {
+        "oldDocsComponents": 82,
+        "newDocsComponents": 105,
+        "repoComponents": 96,
+        "migrationEntries": 82,
+        "approved": 69,
+        "needsReview": 13
+    }
+}
